@@ -1,0 +1,3 @@
+display_name: "安全电脑管家"
+short_description: "安全释放 Windows 空间，并诊断内存占用。"
+default_prompt: "使用 $safe-pc-cleaner 先扫描这台 Windows 电脑，给出按风险分级的清理计划；未经我确认不要删除任何内容。"
